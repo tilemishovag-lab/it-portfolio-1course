@@ -19,7 +19,7 @@
   
 
     
- 3. 📑 Учебные и практические проекты 📑
+3. 📑 Учебные и практические проекты 📑
    1) Рисунок домика_Python Turtle - https://github.com/tilemishovag-lab/OOP-1/tree/main/turtle
    2) Мой сайт для изучения "ВРЕМЕН ПО АНГЛИЙСКОМУ ЯЗЫКУ"
       Цель: Сайт для запоминания времен по английскийскому языку. - https://github.com/tilemishovag-lab/2k-Lab/tree/main/lab10
